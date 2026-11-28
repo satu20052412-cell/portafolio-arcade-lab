@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>María José Ramos Montoya | Ingeniera Multimedia & Creative Technologist</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,600;0,700;1,300&display=swap" rel="stylesheet">
+
+    <!-- CSS stylesheets -->
+    <link rel="stylesheet" href="style/STYLE.CSS">
+    <link rel="stylesheet" href="style/arcade.css">
+</head>
+<body>
+
+    <!-- FONDO HOLOGRÁFICO Y AMBIENTAL -->
+    <aside class="ambient-background" aria-hidden="true">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+        <div class="grid-overlay"></div>
+    </aside>
+
+    <!-- 1. HEADER / NAVBAR -->
+    <header class="navbar-header">
+        <nav class="navbar">
+            <a href="#hero" class="brand-logo">
+                <span class="logo-text">MJRM</span>
+                <span class="logo-dot"></span>
+            </a>
+            
+            <!-- Checkbox Hack para Menú Responsive en CSS Puro sin JS -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span class="sr-only">Abrir menú de navegación</span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#especialidades">Especialidades</a></li>
+                <li><a href="#portafolio">Proyectos</a></li>
+                <li><a href="#videojuegos">Videojuegos</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <!-- 2 & 3. HERO / PORTADA CON ELEMENTOS FUTURISTAS -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                
+                <!-- Lado Izquierdo: Retrato e Interfaz Holográfica -->
+                <figure class="hero-visual">
+                    <div class="holo-frame">
+                        <!-- Elementos de la interfaz sci-fi alrededor del retrato -->
+                        <div class="orbital-ring ring-outer"></div>
+                        <div class="orbital-ring ring-inner"></div>
+                        <div class="holo-corner top-left"></div>
+                        <div class="holo-corner top-right"></div>
+                        <div class="holo-corner bottom-left"></div>
+                        <div class="holo-corner bottom-right"></div>
+                        <div class="floating-particle p-1"></div>
+                        <div class="floating-particle p-2"></div>
+                        <div class="floating-particle p-3"></div>
+                        <div class="hud-coords">SYS.LOC // 7°53'N 72°30'W</div>
+
+                        <!-- Marco e Imagen Principal -->
+                        <figure class="portrait-wrapper">
+                            <img src="img/yo.webp" alt="María José Ramos Montoya - Ingeniera Multimedia" class="portrait-img" width="280" height="400">
+                            <div class="portrait-overlay"></div>
+                        </figure>
+                    </div>
+                </figure>
+
+                <!-- Lado Derecho: Tipografía e Identidad -->
+                <article class="hero-content">
+                    <header class="status-badge">
+                        <span class="pulse-indicator"></span>
+                        <span class="badge-text">MULTIMEDIA ENGINEER / CREATIVE TECHNOLOGIST</span>
+                    </header>
+
+                    <h1 class="hero-title">
+                        MARÍA JOSÉ
+                        <span class="gradient-text">RAMOS MONTOYA</span>
+                    </h1>
+
+                    <p class="hero-subtitle">Ingeniera Multimedia</p>
+
+                    <p class="hero-description">
+                        Transformando ideas en experiencias digitales a través del código, la imagen, la animación y el diseño.
+                    </p>
+
+                    <div class="hero-actions" aria-label="Acciones principales">
+                        <a href="#portafolio" class="btn btn-primary">
+                            <span>VER PORTAFOLIO</span>
+                            <div class="btn-glow"></div>
+                        </a>
+                        <a href="#videojuegos" class="btn btn-secondary">
+                            <span>ARCADE &amp; 3D</span>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- 4. SOBRE MÍ -->
+        <section id="sobre-mi" class="section sobre-mi-section">
+            <div class="container">
+                <div class="section-tag">01 / SOBRE MÍ</div>
+                <h2 class="section-title">Tecnología con una mirada creativa.</h2>
+
+                <div class="sobre-mi-grid">
+                    <article class="editorial-card glass-card">
+                        <div class="hud-line"></div>
+                        <p class="editorial-text">
+                            Como Ingeniera Multimedia, integro disciplinas técnicas y artísticas para construir ecosistemas digitales memorables. Mi enfoque no se limita a la funcionalidad; busco emocionar, comunicar y generar impacto mediante código limpio, estética de vanguardia y narrativa visual.
+                        </p>
+                        <p class="editorial-text">
+                            Especializada en el desarrollo interactivo, animación digital, producción de contenidos y diseño visual, lidero proyectos desde la concepción de la idea hasta la ejecución técnica final.
+                        </p>
+                        <div class="hud-spec-data">
+                            <span>FOCUS: UI/UX & Digital Media</span>
+                            <span>STATUS: Creative Flow Active</span>
+                        </div>
+                    </article>
+
+                    <aside class="quote-card glass-card">
+                        <div class="quote-icon">“</div>
+                        <blockquote class="highlight-quote">
+                            Creo experiencias donde la tecnología y la creatividad dejan de ser mundos separados.
+                        </blockquote>
+                        <div class="quote-signature">— María José Ramos Montoya</div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. ESPECIALIDADES -->
+        <section id="especialidades" class="section especialidades-section">
+            <div class="container">
+                <div class="section-tag">02 / ESPECIALIDADES</div>
+                <h2 class="section-title">Áreas de Impacto</h2>
+
+                <div class="specialties-grid">
+                    
+                    <!-- Tarjeta 1 -->
+                    <article class="specialty-card glass-card">
+                        <div class="card-header">
+                            <span class="card-num">01</span>
+                            <div class="card-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+                            </div>
+                        </div>
+                        <h3>WEB DEVELOPMENT</h3>
+                        <p>Desarrollo de experiencias web modernas, funcionales y visualmente atractivas con alta precisión e interacciones fluidas.</p>
+                        <div class="card-footer-glow"></div>
+                    </article>
+
+                    <!-- Tarjeta 2 -->
+                    <article class="specialty-card glass-card">
+                        <div class="card-header">
+                            <span class="card-num">02</span>
+                            <div class="card-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                            </div>
+                        </div>
+                        <h3>ANIMATION</h3>
+                        <p>Creación de movimiento, narrativa visual y experiencias animadas que cobran vida en interfaces e historias.</p>
+                        <div class="card-footer-glow"></div>
+                    </article>
+
+                    <!-- Tarjeta 3 -->
+                    <article class="specialty-card glass-card">
+                        <div class="card-header">
+                            <span class="card-num">03</span>
+                            <div class="card-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                            </div>
+                        </div>
+                        <h3>AUDIOVISUAL</h3>
+                        <p>Producción y construcción de contenidos audiovisuales con una cuidada identidad visual, ritmo y estética cinematográfica.</p>
+                        <div class="card-footer-glow"></div>
+                    </article>
+
+                    <!-- Tarjeta 4 -->
+                    <article class="specialty-card glass-card">
+                        <div class="card-header">
+                            <span class="card-num">04</span>
+                            <div class="card-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.58 7.58"/><circle cx="11" cy="11" r="2"/></svg>
+                            </div>
+                        </div>
+                        <h3>GRAPHIC DESIGN</h3>
+                        <p>Diseño de piezas visuales, branding, sistemas de diseño y comunicación gráfica sólida para marcas e interfaces.</p>
+                        <div class="card-footer-glow"></div>
+                    </article>
+
+                    <!-- Tarjeta 5 -->
+                    <article class="specialty-card glass-card">
+                        <div class="card-header">
+                            <span class="card-num">05</span>
+                            <div class="card-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                            </div>
+                        </div>
+                        <h3>DISEÑO SONORO</h3>
+                        <p>Creación, postproducción y mezcla de audio, foley y efectos de sonido (SFX) para medios audiovisuales e interactivos.</p>
+                        <div class="card-footer-glow"></div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. PORTAFOLIO -->
+        <section id="portafolio" class="section portafolio-section">
+            <div class="container">
+                <div class="section-tag">03 / PROYECTOS SELECCIONADOS</div>
+                <h2 class="section-title">Galería de Proyectos</h2>
+
+                <div class="portfolio-grid">
+                    
+                    <!-- Proyecto 1 (Largo / Web) -->
+                    <article class="portfolio-card glass-card card-tall">
+                        <div class="portfolio-img-container">
+                            <img src="img/web.webp" alt="Proyecto Interfaz Cyber-Futurista" class="portfolio-img" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <span class="project-category">PROCESOS CREATIVOS</span>
+                                <h3 class="project-title">creacion de prototipos 3D</h3>
+                                <p class="project-desc">Para la elaboracion de prototipos hay todo un proceso creativo</p>
+                                <span class="project-link">Explorar Proyecto &rarr;</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 2 (Normal / Animation) -->
+                    <article class="portfolio-card glass-card">
+                        <div class="portfolio-img-container">
+                            <img src="img/proyecto.webp" alt="Proyecto Animación 3D" class="portfolio-img" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <span class="project-category">Animation</span>
+                                <h3 class="project-title">Secuencia Transversal 3D</h3>
+                                <p class="project-desc">Pieza en movimiento explorando abstracción de formas y físicas fluidas.</p>
+                                <span class="project-link">Explorar Proyecto &rarr;</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 3 (Normal / Audiovisual) -->
+                    <article class="portfolio-card glass-card">
+                        <div class="portfolio-img-container">
+                            <img src="img/PlantillaFotografia.webp" alt="Proyecto Producción Audiovisual" class="portfolio-img" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <span class="project-category">Postproduccion y producción visual</span>
+                                <h3 class="project-title">Produccion visual estetica</h3>
+                                <p class="project-desc">Montaje, corrección de color y diseño integral.</p>
+                                <span class="project-link">Explorar Proyecto &rarr;</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 4 (Ancho / Graphic Design) -->
+                    <article class="portfolio-card glass-card card-wide">
+                        <div class="portfolio-img-container">
+                            <img src="img/diseñomarca.webp" alt="Proyecto Identidad de Marca" class="portfolio-img" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <span class="project-category">Graphic Design</span>
+                                <h3 class="project-title">Sistema de Identidad Visual</h3>
+                                <p class="project-desc">Branding completo, tipografía personalizada y guía de estilo digital.</p>
+                                <span class="project-link">Explorar Proyecto &rarr;</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 5 (Diseño Sonoro con Video HTML5) -->
+                    <article class="portfolio-card glass-card card-wide">
+                        <div class="portfolio-img-container">
+                            <video
+                                class="portfolio-img"
+                                autoplay
+                                muted
+                                loop
+                                controls
+                                playsinline
+                                preload="metadata"
+                                aria-label="Video del proyecto de diseño sonoro">
+                                <source src="mp4/Escena  de Cocina Anime [Diseño sonoro].mp4" type="video/mp4">
+                                Tu navegador no soporta videos HTML5.
+                            </video>
+                            <div class="portfolio-overlay">
+                                <span class="project-category">Diseño Sonoro</span>
+                                <h3 class="project-title">Producción Audiovisual & Foley</h3>
+                                <p class="project-desc">Creación, edición y postproducción de elementos sonoros para piezas audiovisuales.</p>
+                                <span class="project-link">Explorar Proyecto &rarr;</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 6 (Destacado Interactivo / Videojuegos 2D Canvas) -->
+                    <article class="portfolio-card glass-card">
+                        <div class="portfolio-img-container">
+                            <img src="img/diseñomarca.webp" alt="Colección de Videojuegos 2D" class="portfolio-img" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <span class="project-category">Desarrollo Interactivo / Canvas</span>
+                                <h3 class="project-title">Arcade 2D + Minijuego 3D</h3>
+                                <p class="project-desc">Ping-Pong, Fútbol Arcade con IA y un cazador de anomalías en 3D con A-Frame.</p>
+                                <a href="#videojuegos" class="project-link">¡Jugar Ahora en Vivo! &rarr;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. COLECCIÓN DE VIDEOJUEGOS (ARCADE LAB 2D + WEBAR) -->
+        <section id="videojuegos" class="section videojuegos-section">
+            <div class="container">
+                <div class="section-tag">04 / INTERACTIVE ARCADE LAB</div>
+                <h2 class="section-title">Colección de Videojuegos</h2>
+                <p class="arcade-intro-text">
+                    Módulo interactivo desarrollado con <strong>HTML5 Canvas</strong>, <strong>JavaScript ES6+</strong> y <strong>A-Frame (WebXR)</strong>. Cada juego tiene objetivos, niveles de dificultad progresiva, IA calibrada, modo local para 2 jugadores y progreso guardado en tu navegador.
+                </p>
+
+                <!-- TARJETAS DE JUEGOS (con estadísticas guardadas en localStorage) -->
+                <div class="games-grid" id="gameCards">
+
+                    <article class="game-card glass-card" data-game="pong">
+                        <header class="game-card-head">
+                            <span class="game-card-icon" aria-hidden="true">🏓</span>
+                            <span class="game-card-tag">CANVAS 2D · 1P / 2P</span>
+                        </header>
+                        <h3 class="game-card-title">Cyber Ping-Pong</h3>
+                        <p class="game-card-desc">Gana 2 sets de 5 puntos. Cada set sube la velocidad, acorta las paletas y activa obstáculos móviles.</p>
+                        <dl class="game-stats">
+                            <div><dt>Récord</dt><dd data-stat="highScore">0</dd></div>
+                            <div><dt>Nivel máx.</dt><dd data-stat="maxLevel">0</dd></div>
+                            <div><dt>Victorias</dt><dd data-stat="wins">0</dd></div>
+                            <div><dt>Partidas</dt><dd data-stat="played">0</dd></div>
+                        </dl>
+                        <button class="arcade-btn arcade-btn-primary game-card-btn" type="button" data-play="pong"><span>▶ JUGAR</span></button>
+                    </article>
+
+                    <article class="game-card glass-card" data-game="soccer">
+                        <header class="game-card-head">
+                            <span class="game-card-icon" aria-hidden="true">⚽</span>
+                            <span class="game-card-tag">CANVAS 2D · 1P / 2P</span>
+                        </header>
+                        <h3 class="game-card-title">Copa Cyber Fútbol</h3>
+                        <p class="game-card-desc">Torneo de 3 fases: cuartos, semifinal y final. Partidos de 60 s o a 3 goles; si hay empate, Gol de Oro.</p>
+                        <dl class="game-stats">
+                            <div><dt>Récord</dt><dd data-stat="highScore">0</dd></div>
+                            <div><dt>Fase máx.</dt><dd data-stat="maxLevel">0</dd></div>
+                            <div><dt>Copas</dt><dd data-stat="wins">0</dd></div>
+                            <div><dt>Partidas</dt><dd data-stat="played">0</dd></div>
+                        </dl>
+                        <button class="arcade-btn arcade-btn-primary game-card-btn" type="button" data-play="soccer"><span>▶ JUGAR</span></button>
+                    </article>
+
+                    <article class="game-card glass-card game-card-ar" data-game="ar">
+                        <header class="game-card-head">
+                            <span class="game-card-icon" aria-hidden="true">🛸</span>
+                            <span class="game-card-tag">WEBAR · A-FRAME 3D</span>
+                        </header>
+                        <h3 class="game-card-title">Cazador de Anomalías</h3>
+                        <p class="game-card-desc">Explora un espacio 360°, fija la mira sobre anomalías ocultas y captúralas antes de que se agote el tiempo.</p>
+                        <dl class="game-stats">
+                            <div><dt>Récord</dt><dd data-stat="highScore">0</dd></div>
+                            <div><dt>Nivel máx.</dt><dd data-stat="maxLevel">0</dd></div>
+                            <div><dt>Misiones</dt><dd data-stat="wins">0</dd></div>
+                            <div><dt>Partidas</dt><dd data-stat="played">0</dd></div>
+                        </dl>
+                        <button class="arcade-btn arcade-btn-primary game-card-btn" type="button" data-play="ar"><span>▶ JUGAR EN 3D</span></button>
+                    </article>
+                </div>
+
+                <!-- CABINA ARCADE 2D -->
+                <article class="arcade-cabinet" id="arcadeCabinet" aria-label="Cabina arcade 2D">
+
+                    <header class="arcade-top-bar">
+                        <div class="arcade-status-group">
+                            <span class="pulse-indicator"></span>
+                            <span class="arcade-hud-status" id="arcadeHudStatus">SYS.STATUS // STANDBY</span>
+                        </div>
+                        <div class="arcade-game-tabs" role="tablist" aria-label="Selección de videojuego">
+                            <button class="arcade-tab-btn active" id="tabPong" type="button" role="tab" aria-selected="true" data-game="pong">
+                                <span>🏓 PING-PONG</span>
+                            </button>
+                            <button class="arcade-tab-btn" id="tabSoccer" type="button" role="tab" aria-selected="false" data-game="soccer">
+                                <span>⚽ FÚTBOL</span>
+                            </button>
+                        </div>
+                    </header>
+
+                    <div class="arcade-screen-container" id="arcadeScreen">
+                        <div class="holo-corner top-left"></div>
+                        <div class="holo-corner top-right"></div>
+                        <div class="holo-corner bottom-left"></div>
+                        <div class="holo-corner bottom-right"></div>
+                        <div class="arcade-scanlines" aria-hidden="true"></div>
+
+                        <canvas id="arcadeCanvas" width="800" height="500" aria-label="Lienzo de videojuego 2D interactivo"></canvas>
+
+                        <!-- Pantalla de inicio / reglas / selector de modo -->
+                        <div class="arcade-overlay" id="arcadeMenu" aria-live="polite">
+                            <div class="overlay-panel">
+                                <span class="overlay-kicker" id="menuKicker">ARCADE 2D</span>
+                                <h3 class="overlay-title" id="menuTitle">Cyber Ping-Pong</h3>
+                                <p class="overlay-goal" id="menuGoal"></p>
+                                <ul class="overlay-rules" id="menuRules"></ul>
+
+                                <div class="option-row">
+                                    <span class="option-label">MODO</span>
+                                    <div class="option-group" role="radiogroup" aria-label="Modo de juego">
+                                        <button class="option-btn active" type="button" data-mode="1p" role="radio" aria-checked="true">1 JUGADOR VS IA</button>
+                                        <button class="option-btn" type="button" data-mode="2p" role="radio" aria-checked="false">2 JUGADORES LOCAL</button>
+                                    </div>
+                                </div>
+                                <div class="option-row" id="difficultyRow">
+                                    <span class="option-label">IA</span>
+                                    <div class="option-group" role="radiogroup" aria-label="Dificultad de la IA">
+                                        <button class="option-btn" type="button" data-diff="easy" role="radio" aria-checked="false">FÁCIL</button>
+                                        <button class="option-btn active" type="button" data-diff="normal" role="radio" aria-checked="true">NORMAL</button>
+                                        <button class="option-btn" type="button" data-diff="hard" role="radio" aria-checked="false">DIFÍCIL</button>
+                                    </div>
+                                </div>
+                                <p class="overlay-note" id="menuNote"></p>
+                                <p class="overlay-record" id="menuRecord"></p>
+                                <button class="arcade-btn arcade-btn-primary overlay-start" type="button" id="btnStartMatch"><span>▶ COMENZAR PARTIDA</span></button>
+                            </div>
+                        </div>
+
+                        <!-- Pantalla de resultados -->
+                        <div class="arcade-overlay is-hidden" id="arcadeResults" aria-live="polite">
+                            <div class="overlay-panel">
+                                <span class="overlay-kicker">RESULTADO</span>
+                                <h3 class="overlay-title" id="resultTitle"></h3>
+                                <p class="overlay-goal" id="resultSubtitle"></p>
+                                <span class="record-badge is-hidden" id="resultRecord">★ ¡NUEVO RÉCORD!</span>
+                                <dl class="result-lines" id="resultLines"></dl>
+                                <p class="overlay-record" id="resultStats"></p>
+                                <div class="overlay-actions">
+                                    <button class="arcade-btn arcade-btn-primary" type="button" id="btnRematch"><span>🔄 REVANCHA</span></button>
+                                    <button class="arcade-btn arcade-btn-secondary" type="button" id="btnBackMenu"><span>☰ MENÚ</span></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="arcade-deck">
+                        <div class="arcade-action-buttons">
+                            <button class="arcade-btn arcade-btn-primary" type="button" id="btnPlayPause"><span>▶ INICIAR</span></button>
+                            <button class="arcade-btn arcade-btn-secondary" type="button" id="btnReset"><span>🔄 REINICIAR</span></button>
+                            <button class="arcade-btn arcade-btn-secondary" type="button" id="btnMenu"><span>☰ MENÚ</span></button>
+                        </div>
+                        <div class="arcade-action-buttons">
+                            <button class="arcade-btn arcade-btn-secondary js-mute" type="button" title="Activar/Silenciar sonido"><span>🔊 SONIDO: ON</span></button>
+                            <button class="arcade-btn arcade-btn-secondary" type="button" id="btnFullscreen" title="Jugar en pantalla completa"><span>⛶ PANTALLA COMPLETA</span></button>
+                        </div>
+                    </div>
+
+                    <footer class="arcade-legend" id="controlsLegend" aria-label="Controles del videojuego"></footer>
+
+                    <div class="arcade-touch-controls" id="arcadeTouchControls" aria-label="Controles táctiles en pantalla">
+                        <div class="d-pad-container">
+                            <button class="touch-btn touch-up" type="button" id="touchUp" aria-label="Arriba">▲</button>
+                            <button class="touch-btn touch-left" type="button" id="touchLeft" aria-label="Izquierda">◄</button>
+                            <div class="touch-center-blank"></div>
+                            <button class="touch-btn touch-right" type="button" id="touchRight" aria-label="Derecha">►</button>
+                            <button class="touch-btn touch-down" type="button" id="touchDown" aria-label="Abajo">▼</button>
+                        </div>
+                        <div class="touch-action-container">
+                            <button class="touch-btn-action" type="button" id="touchAction" aria-label="Botón de acción">PAUSA</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CABINA WEBAR / A-FRAME: CAZADOR DE ANOMALÍAS DIMENSIONALES -->
+                <article class="arcade-cabinet ar-cabinet" id="arCabinet" aria-label="Minijuego 3D Cazador de Anomalías Dimensionales">
+                    <header class="arcade-top-bar">
+                        <div class="arcade-status-group">
+                            <span class="pulse-indicator"></span>
+                            <span class="arcade-hud-status" id="arStatus">AR.STATUS // EN ESPERA</span>
+                        </div>
+                        <h3 class="ar-heading">🛸 CAZADOR DE ANOMALÍAS DIMENSIONALES</h3>
+                    </header>
+
+                    <div class="ar-stage" id="arStage">
+                        <!-- A-Frame se carga bajo demanda desde: https://aframe.io/releases/1.6.0/aframe.min.js -->
+                        <div class="ar-scene-host" id="arSceneHost" data-aframe-src="https://aframe.io/releases/1.6.0/aframe.min.js"></div>
+                        <div class="holo-corner top-left"></div>
+                        <div class="holo-corner top-right"></div>
+                        <div class="holo-corner bottom-left"></div>
+                        <div class="holo-corner bottom-right"></div>
+
+                        <div class="arcade-overlay" id="arMenu" aria-live="polite">
+                            <div class="overlay-panel">
+                                <span class="overlay-kicker">WEBAR · A-FRAME</span>
+                                <h3 class="overlay-title">Cazador de Anomalías</h3>
+                                <p class="overlay-goal">Rastrea y captura <strong>10 anomalías dimensionales</strong> antes de que se agote el tiempo.</p>
+                                <ul class="overlay-rules">
+                                    <li>Las anomalías están casi invisibles: sigue su halo de partículas.</li>
+                                    <li>Mantén la mira encima <strong>1,2 s</strong> para escanear y capturar (+2 s de tiempo).</li>
+                                    <li>Si apartas la mira antes de tiempo, la anomalía vuelve a ocultarse.</li>
+                                    <li>Nivel 2 (5 capturas): algunas se teletransportan si fallas el escaneo. Nivel 3 (8): se desplazan.</li>
+                                </ul>
+                                <div class="option-row">
+                                    <span class="option-label">DIFICULTAD</span>
+                                    <div class="option-group" role="radiogroup" aria-label="Dificultad">
+                                        <button class="option-btn" type="button" data-ardiff="easy" role="radio" aria-checked="false">EXPLORADOR · 75 s</button>
+                                        <button class="option-btn active" type="button" data-ardiff="normal" role="radio" aria-checked="true">AGENTE · 60 s</button>
+                                        <button class="option-btn" type="button" data-ardiff="hard" role="radio" aria-checked="false">ÉLITE · 45 s</button>
+                                    </div>
+                                </div>
+                                <p class="overlay-record" id="arRecord"></p>
+                                <button class="arcade-btn arcade-btn-primary overlay-start" type="button" id="arStart" disabled><span>CARGANDO MOTOR 3D…</span></button>
+                            </div>
+                        </div>
+
+                        <div class="arcade-overlay is-hidden" id="arPaused">
+                            <div class="overlay-panel overlay-compact">
+                                <h3 class="overlay-title">MISIÓN EN PAUSA</h3>
+                                <button class="arcade-btn arcade-btn-primary overlay-start" type="button" id="arResume"><span>▶ CONTINUAR</span></button>
+                            </div>
+                        </div>
+
+                        <div class="arcade-overlay is-hidden" id="arResults" aria-live="polite">
+                            <div class="overlay-panel">
+                                <span class="overlay-kicker">REPORTE DE MISIÓN</span>
+                                <h3 class="overlay-title" id="arResultTitle"></h3>
+                                <p class="overlay-goal" id="arResultSubtitle"></p>
+                                <span class="record-badge is-hidden" id="arResultRecord">★ ¡NUEVO RÉCORD!</span>
+                                <dl class="result-lines" id="arResultLines"></dl>
+                                <p class="overlay-record" id="arResultStats"></p>
+                                <div class="overlay-actions">
+                                    <button class="arcade-btn arcade-btn-primary" type="button" id="arRestart"><span>🔄 REINTENTAR</span></button>
+                                    <button class="arcade-btn arcade-btn-secondary" type="button" id="arBackMenu"><span>☰ MENÚ</span></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="arcade-deck">
+                        <div class="arcade-action-buttons">
+                            <button class="arcade-btn arcade-btn-secondary" type="button" id="arBtnPause" disabled><span>⏸ PAUSAR</span></button>
+                            <button class="arcade-btn arcade-btn-secondary" type="button" id="arBtnRecenter"><span>🎯 CENTRAR VISTA</span></button>
+                        </div>
+                        <div class="arcade-action-buttons">
+                            <button class="arcade-btn arcade-btn-secondary js-mute" type="button" title="Activar/Silenciar sonido"><span>🔊 SONIDO: ON</span></button>
+                            <button class="arcade-btn arcade-btn-secondary" type="button" id="arBtnFullscreen"><span>⛶ PANTALLA COMPLETA</span></button>
+                        </div>
+                    </div>
+
+                    <footer class="arcade-legend" aria-label="Controles del minijuego 3D">
+                        <div class="legend-group">
+                            <span class="legend-role">MIRAR:</span>
+                            Arrastra con el ratón o el dedo · gira el móvil ·
+                            <span class="key-badge"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span> /
+                            <span class="key-badge"><kbd>▲</kbd><kbd>◄</kbd><kbd>▼</kbd><kbd>►</kbd></span>
+                        </div>
+                        <div class="legend-group">
+                            <span class="legend-role">CAPTURAR:</span> mantén la mira 1,2 s
+                            <span class="key-badge"><kbd>P</kbd></span> Pausa
+                        </div>
+                    </footer>
+                </article>
+            </div>
+        </section>
+
+        <!-- 8. HABILIDADES -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-tag">05 / SKILLS</div>
+                <h2 class="section-title">Habilidades Técnicas & Creativas</h2>
+
+                <div class="skills-wrapper glass-card">
+                    <div class="skills-category">
+                        <h3>Desarrollo & Web</h3>
+                        <div class="chips-group">
+                            <div class="skill-chip"><span class="chip-dot"></span>HTML5 Semántico & Canvas API</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>JavaScript ES6+ & POO</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>CSS3 Avanzado / Grid / Flexbox</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Físicas 2D & Game Loops</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>WebXR / A-Frame</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Diseño UI/UX</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Responsive Web Design</div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category">
+                        <h3>Multimedia & Motion</h3>
+                        <div class="chips-group">
+                            <div class="skill-chip"><span class="chip-dot"></span>Animación Digital</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Web Audio API Sintetizado</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Motion Graphics</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Producción Audiovisual</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Edición de Video</div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category">
+                        <h3>Diseño & Estrategia</h3>
+                        <div class="chips-group">
+                            <div class="skill-chip"><span class="chip-dot"></span>Diseño Gráfico</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Branding & Identidad</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Creatividad Visual</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Asset Pipeline 3D/2D</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. PROCESO CREATIVO -->
+        <section id="proceso" class="section proceso-section">
+            <div class="container">
+                <div class="section-tag">06 / CREATIVE PROCESS</div>
+                <h2 class="section-title">Metodología de Trabajo</h2>
+
+                <div class="process-timeline">
+                    <div class="timeline-line"></div>
+
+                    <!-- Paso 1 -->
+                    <div class="process-step glass-card">
+                        <div class="step-number">01</div>
+                        <h3 class="step-title">IDEA</h3>
+                        <p class="step-desc">Conceptualización, investigación, briefs y abstracción del problema a resolver.</p>
+                    </div>
+
+                    <!-- Paso 2 -->
+                    <div class="process-step glass-card">
+                        <div class="step-number">02</div>
+                        <h3 class="step-title">DESIGN</h3>
+                        <p class="step-desc">Construcción de la identidad visual, wireframes, prototipos y dirección estética.</p>
+                    </div>
+
+                    <!-- Paso 3 -->
+                    <div class="process-step glass-card">
+                        <div class="step-number">03</div>
+                        <h3 class="step-title">CREATE</h3>
+                        <p class="step-desc">Desarrollo de código, animación, edición audiovisual y composición interactiva.</p>
+                    </div>
+
+                    <!-- Paso 4 -->
+                    <div class="process-step glass-card">
+                        <div class="step-number">04</div>
+                        <h3 class="step-title">EXPERIENCE</h3>
+                        <p class="step-desc">Optimización, pruebas finales y despliegue del resultado memorable.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. CONTACTO -->
+        <section id="contacto" class="section contacto-section">
+            <div class="container">
+                <div class="contacto-wrapper glass-card">
+                    <div class="contacto-glow"></div>
+                    <div class="section-tag">START A PROJECT</div>
+                    <h2 class="contacto-title">LET'S CREATE SOMETHING NEW</h2>
+                    <p class="contacto-subtitle">¿Tienes una idea, proyecto o colaboración en mente?</p>
+
+                    <div class="contacto-links">
+                        <a href="mailto:maria.ramos@example.com" class="contacto-btn email-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <span>Enviar Correo</span>
+                        </a>
+                        
+                        <a href="https://www.behance.net/Majoramos24" target="_blank" rel="noopener noreferrer" class="contacto-btn social-btn">Behance</a>
+                        <a href="https://www.instagram.com/_majito_montoya/r" target="_blank" rel="noopener noreferrer" class="contacto-btn social-btn">Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 11. FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <span class="footer-name">MARÍA JOSÉ RAMOS MONTOYA</span>
+                <span class="footer-role">Multimedia Engineer & Creative Technologist</span>
+            </div>
+
+            <div class="footer-copy">
+                <p>&copy; 2026 María José Ramos Montoya. Todos los derechos reservados.</p>
+            </div>
+
+            <div class="footer-socials">
+                <a href="#hero">Inicio</a>
+                <a href="#portafolio">Portafolio</a>
+                <a href="#videojuegos">Videojuegos</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS MODULARES (orden importa: utilidades → juegos → gestores) -->
+    <script src="js/lib-loader.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/base-game.js"></script>
+    <script src="js/pong.js"></script>
+    <script src="js/soccer.js"></script>
+    <script src="js/arcade.js"></script>
+    <!-- Minijuego WebAR: carga A-Frame 1.6.0 bajo demanda al acercarse a la sección -->
+    <script src="js/ar-game.js"></script>
+
+</body>
+</html>

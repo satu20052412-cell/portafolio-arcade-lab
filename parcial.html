@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>María José Ramos Montoya | Ingeniera Multimedia & Creative Technologist</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,600;0,700;1,300&display=swap" rel="stylesheet">
+
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="style/STYLE.CSS">
+</head>
+<body>
+
+    <!-- FONDO HOLOGRÁFICO Y AMBIENTAL -->
+    <aside class="ambient-background" aria-hidden="true">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+        <div class="grid-overlay"></div>
+    </aside>
+
+    <!-- 1. HEADER / NAVBAR -->
+    <header class="navbar-header">
+        <nav class="navbar">
+            <a href="#hero" class="brand-logo">
+                <span class="logo-text">MJRM</span>
+                <span class="logo-dot"></span>
+            </a>
+            
+            <!-- Checkbox Hack para Menú Responsive en CSS Puro sin JS -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span class="sr-only">Abrir menú de navegación</span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#especialidades">Especialidades</a></li>
+                <li><a href="#portafolio">Proyectos</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <!-- 2 & 3. HERO / PORTADA CON ELEMENTOS FUTURISTAS -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                
+                <!-- Lado Izquierdo: Retrato e Interfaz Holográfica -->
+                <figure class="hero-visual">
+                    <div class="holo-frame">
+                        <!-- Elementos de la interfaz sci-fi alrededor del retrato -->
+                        <div class="orbital-ring ring-outer"></div>
+                        <div class="orbital-ring ring-inner"></div>
+                        <div class="holo-corner top-left"></div>
+                        <div class="holo-corner top-right"></div>
+                        <div class="holo-corner bottom-left"></div>
+                        <div class="holo-corner bottom-right"></div>
+                        <div class="floating-particle p-1"></div>
+                        <div class="floating-particle p-2"></div>
+                        <div class="floating-particle p-3"></div>
+                        <div class="hud-coords">SYS.LOC // 7°53'N 72°30'W</div>
+
+                        <!-- Marco e Imagen Principal -->
+                        <figure class="portrait-wrapper">
+                            <img src="img/yo.webp" alt="María José Ramos Montoya - Ingeniera Multimedia" class="portrait-img">
+                            <div class="portrait-overlay"></div>
+                        </figure>
+                    </div>
+                </figure>
+
+                <!-- Lado Derecho: Tipografía e Identidad -->
+                <article class="hero-content">
+<header class="status-badge">
+                    <span class="pulse-indicator"></span>
+                    <span class="badge-text">MULTIMEDIA ENGINEER / CREATIVE TECHNOLOGIST</span>
+                </header>
+
+                    <h1 class="hero-title">
+                        MARÍA JOSÉ
+                        <span class="gradient-text">RAMOS MONTOYA</span>
+                    </h1>
+
+                    <p class="hero-subtitle">Ingeniera Multimedia</p>
+
+                    <p class="hero-description">
+                        Transformando ideas en experiencias digitales a través del código, la imagen, la animación y el diseño.
+                    </p>
+
+                    <div class="hero-actions" aria-label="Acciones principales">
+                        <a href="#portafolio" class="btn btn-primary">
+                            <span>VER PORTAFOLIO</span>
+                            <div class="btn-glow"></div>
+                        </a>
+                        <a href="#sobre-mi" class="btn btn-secondary">
+                            <span>CONÓCEME</span>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- 4. SOBRE MÍ -->
+        <section id="sobre-mi" class="section sobre-mi-section">
+            <div class="container">
+                <div class="section-tag">01 / SOBRE MÍ</div>
+                <h2 class="section-title">Tecnología con una mirada creativa.</h2>
+
+                <div class="sobre-mi-grid">
+                    <article class="editorial-card glass-card">
+                        <div class="hud-line"></div>
+                        <p class="editorial-text">
+                            Como Ingeniera Multimedia, integro disciplinas técnicas y artísticas para construir ecosistemas digitales memorables. Mi enfoque no se limita a la funcionalidad; busco emocionar, comunicar y generar impacto mediante código limpio, estética de vanguardia y narrativa visual.
+                        </p>
+                        <p class="editorial-text">
+                            Especializada en el desarrollo interactivo, animación digital, producción de contenidos y diseño visual, lidero proyectos desde la concepción de la idea hasta la ejecución técnica final.
+                        </p>
+                        <div class="hud-spec-data">
+                            <span>FOCUS: UI/UX & Digital Media</span>
+                            <span>STATUS: Creative Flow Active</span>
+                        </div>
+                    </article>
+
+                    <aside class="quote-card glass-card">
+                        <div class="quote-icon">“</div>
+                        <blockquote class="highlight-quote">
+                            Creo experiencias donde la tecnología y la creatividad dejan de ser mundos separados.
+                        </blockquote>
+                        <div class="quote-signature">— María José Ramos Montoya</div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. ESPECIALIDADES -->
+        <section id="especialidades" class="section especialidades-section">
+            <div class="container">
+                <div class="section-tag">02 / ESPECIALIDADES</div>
+                <h2 class="section-title">Áreas de Impacto</h2>
+
+                <div class="specialties-grid">
+                    
+                    <!-- Tarjeta 1 -->
+                    <article class="specialty-card glass-card">
+                        <div class="card-header">
+                            <span class="card-num">01</span>
+                            <div class="card-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+                            </div>
+                        </div>
+                        <h3>WEB DEVELOPMENT</h3>
+                        <p>Desarrollo de experiencias web modernas, funcionales y visualmente atractivas con alta precisión e interacciones fluidas.</p>
+                        <div class="card-footer-glow"></div>
+                    </article>
+
+                    <!-- Tarjeta 2 -->
+                    <article class="specialty-card glass-card">
+                        <div class="card-header">
+                            <span class="card-num">02</span>
+                            <div class="card-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                            </div>
+                        </div>
+                        <h3>ANIMATION</h3>
+                        <p>Creación de movimiento, narrativa visual y experiencias animadas que cobran vida en interfaces e historias.</p>
+                        <div class="card-footer-glow"></div>
+                    </article>
+
+                    <!-- Tarjeta 3 -->
+                    <article class="specialty-card glass-card">
+                        <div class="card-header">
+                            <span class="card-num">03</span>
+                            <div class="card-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                            </div>
+                        </div>
+                        <h3>AUDIOVISUAL</h3>
+                        <p>Producción y construcción de contenidos audiovisuales con una cuidada identidad visual, ritmo y estética cinematográfica.</p>
+                        <div class="card-footer-glow"></div>
+                    </article>
+
+                    <!-- Tarjeta 4 -->
+                    <article class="specialty-card glass-card">
+                        <div class="card-header">
+                            <span class="card-num">04</span>
+                            <div class="card-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.58 7.58"/><circle cx="11" cy="11" r="2"/></svg>
+                            </div>
+                        </div>
+                        <h3>GRAPHIC DESIGN</h3>
+                        <p>Diseño de piezas visuales, branding, sistemas de diseño y comunicación gráfica sólida para marcas e interfaces.</p>
+                        <div class="card-footer-glow"></div>
+                    </article>
+                     <!-- Tarjeta 5 -->
+                    <article class="specialty-card glass-card">
+                        <div class="card-header">
+                            <span class="card-num">05</span>
+                            <div class="card-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                            </div>
+                        </div>
+                        <h3>DISEÑO SONORO</h3>
+                        <p>Creación, postproducción y mezcla de audio, foley y efectos de sonido (SFX) para medios audiovisuales e interactivos, orientados a potenciar la narrativa y la experiencia del usuario. y estética cinematográfica.</p>
+                        <div class="card-footer-glow"></div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. PORTAFOLIO -->
+        <section id="portafolio" class="section portafolio-section">
+            <div class="container">
+                <div class="section-tag">03 / PROYECTOS SELECCIONADOS</div>
+                <h2 class="section-title">Galería de Proyectos</h2>
+
+                <div class="portfolio-grid">
+                    
+                    <!-- Proyecto 1 (Largo / Web) -->
+                    <article class="portfolio-card glass-card card-tall">
+                        <div class="portfolio-img-container">
+                            <img src="img/web.webp" alt="Proyecto Interfaz Cyber-Futurista" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <span class="project-category">PROCESOS CREATIVOS</span>
+                                <h3 class="project-title">creacion de prototipos 3D</h3>
+                                <p class="project-desc">Para la elaboracion de prototipos hay todo un proceso creativo</p>
+                                <span class="project-link">Explorar Proyecto &rarr;</span>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Proyecto 2 (Normal / Animation) -->
+                    <article class="portfolio-card glass-card">
+                        <div class="portfolio-img-container">
+                            <img src="img/proyecto.webp" alt="Proyecto Animación 3D" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <span class="project-category">Animation</span>
+                                <h3 class="project-title">Secuencia Transversal 3D</h3>
+                                <p class="project-desc">Pieza en movimiento explorando abstracción de formas y físicas fluidas.</p>
+                               
+                                <span class="project-link">Explorar Proyecto &rarr;</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 3 (Normal / Audiovisual) -->
+                    <article class="portfolio-card glass-card">
+                        <div class="portfolio-img-container">
+                            <img src="img/PlantillaFotografia.webp" alt="Proyecto Producción Audiovisual" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <span class="project-category">Postproduccion y producción visual</span>
+                                <h3 class="project-title">Produccion visual estetica </h3>
+                                <p class="project-desc">Montaje, corrección de color y diseño integral.</p>
+                                <span class="project-link">Explorar Proyecto &rarr;</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 4 (Ancho / Graphic Design) -->
+                    <article class="portfolio-card glass-card card-wide">
+                        <div class="portfolio-img-container">
+                            <img src="img/diseñomarca.webp" alt="Proyecto Identidad de Marca" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <span class="project-category">Graphic Design</span>
+                                <h3 class="project-title">Sistema de Identidad Visual</h3>
+                                <p class="project-desc">Branding completo, tipografía personalizada y guía de estilo digital.</p>
+                                <span class="project-link">Explorar Proyecto &rarr;</span>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Proyecto 4 (Ancho /DISEÑO SONORO) -->
+                             <article class="portfolio-card glass-card">
+                                <div class="portfolio-img-container">
+                                  <img src="img/proyecto.webp" alt="Proyecto Animación 3D" class="portfolio-img">
+                                    <div class="portfolio-overlay">
+                                  <span class="project-category">Diseño Sonoro</span>
+                                <h3 class="project-title">Secuencia Transversal Produccion Audiovisual</h3>
+                            <p class="project-desc"> Creación, edición y postproducción de elementos audibles para medios audiovisuales e interactivos..</p>
+                               
+                                <span class="project-link">Explorar Proyecto &rarr;</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. HABILIDADES -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-tag">04 / SKILLS</div>
+                <h2 class="section-title">Habilidades Técnicas & Creativas</h2>
+
+                <div class="skills-wrapper glass-card">
+                    <div class="skills-category">
+                        <h3>Desarrollo & Web</h3>
+                        <div class="chips-group">
+                            <div class="skill-chip"><span class="chip-dot"></span>HTML5 Semántico</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>CSS3 Avanzado / Grid / Flexbox</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Diseño UI/UX</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Responsive Web Design</div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category">
+                        <h4>Multimedia & Motion</h4>
+                        <div class="chips-group">
+                            <div class="skill-chip"><span class="chip-dot"></span>Animación Digital</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Motion Graphics</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Producción Audiovisual</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Edición de Video</div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category">
+                        <h4>Diseño & Estrategia</h4>
+                        <div class="chips-group">
+                            <div class="skill-chip"><span class="chip-dot"></span>Diseño Gráfico</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Branding & Identidad</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Creatividad Visual</div>
+                            <div class="skill-chip"><span class="chip-dot"></span>Asset Pipeline 3D/2D</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. PROCESO CREATIVO -->
+        <section id="proceso" class="section proceso-section">
+            <div class="container">
+                <div class="section-tag">05 / CREATIVE PROCESS</div>
+                <h2 class="section-title">Metodología de Trabajo</h2>
+
+                <div class="process-timeline">
+                    <div class="timeline-line"></div>
+
+                    <!-- Paso 1 -->
+                    <div class="process-step glass-card">
+                        <div class="step-number">01</div>
+                        <h3 class="step-title">IDEA</h3>
+                        <p class="step-desc">Conceptualización, investigación, briefs y abstracción del problema a resolver.</p>
+                    </div>
+
+                    <!-- Paso 2 -->
+                    <div class="process-step glass-card">
+                        <div class="step-number">02</div>
+                        <h3 class="step-title">DESIGN</h3>
+                        <p class="step-desc">Construcción de la identidad visual, wireframes, prototipos y dirección estética.</p>
+                    </div>
+
+                    <!-- Paso 3 -->
+                    <div class="process-step glass-card">
+                        <div class="step-number">03</div>
+                        <h3 class="step-title">CREATE</h3>
+                        <p class="step-desc">Desarrollo de código, animación, edición audiovisual y composición interactiva.</p>
+                    </div>
+
+                    <!-- Paso 4 -->
+                    <div class="process-step glass-card">
+                        <div class="step-number">04</div>
+                        <h3 class="step-title">EXPERIENCE</h3>
+                        <p class="step-desc">Optimización, pruebas finales y despliegue del resultado memorable.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. CONTACTO -->
+        <section id="contacto" class="section contacto-section">
+            <div class="container">
+                <div class="contacto-wrapper glass-card">
+                    <div class="contacto-glow"></div>
+                    <div class="section-tag">START A PROJECT</div>
+                    <h2 class="contacto-title">LET'S CREATE SOMETHING NEW</h2>
+                    <p class="contacto-subtitle">¿Tienes una idea, proyecto o colaboración en mente?</p>
+
+                    <div class="contacto-links">
+                        <a href="mailto:maria.ramos@example.com" class="contacto-btn email-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <span>Enviar Correo</span>
+                        </a>
+                        
+                    <a href="https://www.behance.net/Majoramos24" target="_blank" rel="noopener noreferrer" class="contacto-btn social-btn">Behance</a>
+                        <a href="https://www.instagram.com/_majito_montoya/r" target="_blank" rel="noopener noreferrer" class="contacto-btn social-btn">Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 10. FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <span class="footer-name">MARÍA JOSÉ RAMOS MONTOYA</span>
+                <span class="footer-role">Multimedia Engineer & Creative Technologist</span>
+            </div>
+
+            <div class="footer-copy">
+                <p>&copy; 2026 María José Ramos Montoya. Todos los derechos reservados.</p>
+            </div>
+
+            <div class="footer-socials">
+                <a href="#hero">Inicio</a>
+                <a href="#portafolio">Portafolio</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
